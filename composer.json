@@ -43,7 +43,7 @@
         "maatify/json": "^5.0",
         "maatify/functions": "^5.0",
         "maatify/logger": "^5.0 || ^7.0",
-        "giggsey/libphonenumber-for-php": "^8.13",
+        "giggsey/libphonenumber-for-php": "^9.0.46",
         "maatify/daves-email-validation-tool": "^5.0",
       "ext-curl": "*"
     },
